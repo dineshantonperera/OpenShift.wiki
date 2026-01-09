@@ -75,7 +75,7 @@ The minimum requirements for this installation are
 Some should be smiling by now because most of us have these kinds of resources. And for the purpose of this course, we’ll first be installing the Openshift local, and later on we will also be installing the SNO using the assisted installer. And at the end of this course, I will show you how to install Openshift using the IPI and the UPI methods on bare metal and other cloud service providers.
 
 Before I round off with this lesson, let me quickly address the following: OKD and MiniShift; OpenShift Sandbox, and OpenShift on Cloud.
-<img width="796" height="99" alt="image" src="https://github.com/user-attachments/assets/0fbd368d-421b-464f-a232-d218c247fd32" />
+
 
 <img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/3482d4b6-121c-4a8d-852b-dc7bdef01305" />
 
