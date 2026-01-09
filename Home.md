@@ -1,5 +1,8 @@
 Welcome to the OpenShift wiki!
 <img width="693" height="405" alt="image" src="https://github.com/user-attachments/assets/e0ab6e26-bd70-4098-b06f-f7b47b926728" />
+
+
+
 In this lesson, you will understand everything about how to install OpenShift Container Platform.
 
 Installing OpenShift
