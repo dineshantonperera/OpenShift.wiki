@@ -112,7 +112,7 @@ We also discussed the sandbox for Openshift, which allows  using Openshift witho
 
 Finally, we discussed various approaches to Openshift on the cloud, such as IAAS (infrastructure as a service), managed service, Openshift dedicated, and Openshift online.
 
-I hope I have been able to do justice to this lesson, I’ll see you in the next lesson, which is [the step by step guide of how to install the OpenShift cluster locally on a Laptop or Desktop](https://tekneed.com/how-to-install-openshift-container-platform-on-a-laptop-or-desktop/). Bye for now.
+I hope I have been able to do justice to this lesson, I’ll see you in the next lesson, which is [the step by step guide of how to install the OpenShift cluster locally on a Laptop or Desktop](https://tekneed.com/how-to-install-openshift-on-a-laptop-or-desktop/). Bye for now.
 
 
 
