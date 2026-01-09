@@ -87,3 +87,88 @@ oc auth can-i '*' '*' --all-namespaces
 🔟 CRC-specific checks
 crc status
 crc console
+
+-----------------------------------------------------------------------------------
+Common OpenShift workloads
+1️⃣ Deployment
+
+Most modern OpenShift apps use this.
+
+Check:
+
+oc get deployment
+
+
+Logs:
+
+oc logs -f deployment/<name>
+
+2️⃣ DeploymentConfig (DC)
+
+Older / OpenShift-specific workload.
+
+Check:
+
+oc get dc
+
+
+Logs:
+
+oc logs -f dc/<name>
+
+3️⃣ Job / CronJob
+
+Used for one-time or scheduled tasks.
+
+Check:
+
+oc get job
+oc get cronjob
+
+
+Logs:
+
+oc logs -f job/<name>
+
+4️⃣ StatefulSet
+
+Used for databases (Kafka, MongoDB, etc.)
+
+Check:
+
+oc get statefulset
+
+
+Logs:
+
+oc logs -f statefulset/<name>
+
+Fast way to identify (recommended)
+
+Run this and paste the output:
+
+oc get all
+
+
+That will show pods, deployments, dc, jobs, services, etc., and I’ll tell you exactly which workload you’re using and the right oc logs command.
+
+If you just want logs NOW
+
+Get a pod:
+
+oc get pods
+
+
+Pick one pod and run:
+
+oc logs -f <pod-name>
+
+
+If you want, paste:
+
+oc get all
+
+
+or
+
+oc get pods
